@@ -1,0 +1,16 @@
+C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\bin\Debug\wpfHelloWorld.exe.config
+C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\bin\Debug\wpfHelloWorld.exe
+C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\bin\Debug\wpfHelloWorld.pdb
+C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\obj\Debug\wpfHelloWorld.csproj.AssemblyReference.cache
+C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\obj\Debug\MainWindow.g.cs
+C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\obj\Debug\App.g.cs
+C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\obj\Debug\wpfHelloWorld_MarkupCompile.cache
+C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\obj\Debug\wpfHelloWorld_MarkupCompile.lref
+C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\obj\Debug\MainWindow.baml
+C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\obj\Debug\wpfHelloWorld.g.resources
+C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\obj\Debug\wpfHelloWorld.Properties.Resources.resources
+C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\obj\Debug\wpfHelloWorld.csproj.GenerateResource.cache
+C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\obj\Debug\wpfHelloWorld.csproj.CoreCompileInputs.cache
+C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\obj\Debug\wpfHelloWorld.exe
+C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\obj\Debug\wpfHelloWorld.pdb
+C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\obj\Debug\wpfHelloWorld.exe.config
