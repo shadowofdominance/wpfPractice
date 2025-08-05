@@ -5,7 +5,8 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:wpfHelloWorld"
         mc:Ignorable="d"
-        Title="Welcome Page" Height="379" Width="512">
+        Title="Welcome Page" Height="379" Width="512"
+        WindowStartupLocation="CenterScreen" WindowState="Normal" Topmost="True" SizeToContent="Manual">
     <StackPanel>
         <Button Content="Click Me" FontSize="16" FontWeight="Medium" FontFamily="Bahnschrift"/>
         <Label Content="Hello, WPF" HorizontalAlignment="Center"/>
