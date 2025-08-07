@@ -14,3 +14,5 @@ C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\obj\Debug\wpfHelloWorld.csp
 C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\obj\Debug\wpfHelloWorld.exe
 C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\obj\Debug\wpfHelloWorld.pdb
 C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\obj\Debug\wpfHelloWorld.exe.config
+C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\obj\Debug\page1.g.cs
+C:\Users\acd07\Documents\Practicals\C#\wpfHelloWorld\obj\Debug\page1.baml

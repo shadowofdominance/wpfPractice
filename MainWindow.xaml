@@ -7,16 +7,11 @@
         mc:Ignorable="d"
         Title="Welcome Page" Height="379" Width="512"
         WindowStartupLocation="CenterScreen" WindowState="Normal" Topmost="True" SizeToContent="Manual">
-    <StackPanel>
-        <Button Content="Click Me" FontSize="16" FontWeight="Medium" FontFamily="Bahnschrift"/>
-        <Label Content="Hello, WPF" HorizontalAlignment="Center"/>
-        <Button>
-            <Button.Content>
-                Property Element Syntax
-            </Button.Content>
-            <Button.Background>
-                <SolidColorBrush Color="Azure"/>
-            </Button.Background>
-        </Button>
-    </StackPanel>
+    <Grid>
+        <Button
+            x:Name="myButton"
+            Content="Click Me"
+            
+            ></Button>
+    </Grid>
 </Window>

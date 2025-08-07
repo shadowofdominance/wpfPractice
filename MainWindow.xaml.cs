@@ -23,6 +23,8 @@ namespace wpfHelloWorld
         public MainWindow()
         {
             InitializeComponent();
+            myButton.FontSize = 22;
+            myButton.Content = "Dont Click me!";
         }
     }
 }
